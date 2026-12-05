@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kuafi Phone</string>
+    <string name="developer_name">Abdullahil Kuafi</string>
+
+    <!-- Navigation -->
+    <string name="nav_recents">Recents</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_keypad">Keypad</string>
+    <string name="nav_favourites">Favourites</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_back">Navigate back</string>
+
+    <!-- Default Dialer Banner & Status -->
+    <string name="default_dialer_title">Set Kuafi Phone as default</string>
+    <string name="default_dialer_subtitle">Handle incoming calls, dual-SIM dialing, and the full in-call experience.</string>
+    <string name="default_dialer_action">Set Default</string>
+    <string name="default_dialer_active">Active Default Dialer</string>
+    <string name="default_dialer_inactive">Not Default Dialer</string>
+
+    <!-- Permissions -->
+    <string name="perm_grant">Grant Permission</string>
+    <string name="perm_open_settings">App Settings</string>
+    <string name="perm_granted">Granted</string>
+    <string name="perm_denied">Required</string>
+    <string name="perm_call_log_title">Call History Permission Needed</string>
+    <string name="perm_call_log_desc">Allow Kuafi Phone to read your call log to display incoming, outgoing, and missed calls.</string>
+    <string name="perm_contacts_title">Contacts Permission Needed</string>
+    <string name="perm_contacts_desc">Allow Kuafi Phone to access your contacts for caller lookup, search, and favourites.</string>
+    <string name="perm_call_phone_missing">Phone call permission is required to place SIM calls directly. Opening system dialer instead.</string>
+
+    <!-- Keypad -->
+    <string name="keypad_enter_number">Enter a phone number</string>
+    <string name="keypad_call">Call</string>
+    <string name="keypad_add_contact">Add to Contacts</string>
+    <string name="cd_backspace">Delete last digit</string>
+    <string name="cd_clear_number">Clear phone number</string>
+    <string name="choose_sim_title">Select SIM Card</string>
+    <string name="sim_ask_every_time">Ask every time</string>
+
+    <!-- Recents & Contacts -->
+    <string name="search_contacts_hint">Search contacts or numbers</string>
+    <string name="empty_recents_title">No recent calls</string>
+    <string name="empty_recents_desc">Your incoming, outgoing, and missed calls will appear here.</string>
+    <string name="empty_contacts_title">No contacts found</string>
+    <string name="empty_contacts_desc">Tap + to add a new contact or adjust your search query.</string>
+    <string name="empty_favourites_title">No favourite contacts yet</string>
+    <string name="empty_favourites_desc">Star any contact from the Contacts tab to pin them here for one-tap calling.</string>
+
+    <!-- In-Call -->
+    <string name="incall_mute">Mute</string>
+    <string name="incall_unmute">Unmute</string>
+    <string name="incall_keypad">Keypad</string>
+    <string name="incall_speaker">Speaker</string>
+    <string name="incall_audio">Audio</string>
+    <string name="incall_hold">Hold</string>
+    <string name="incall_resume">Resume</string>
+    <string name="incall_end">End Call</string>
+    <string name="incall_answer">Answer</string>
+    <string name="incall_decline">Decline</string>
+    <string name="incall_recording_unavailable">Recording: Unavailable (OS Restricted)</string>
+    <string name="incall_recording_active">REC</string>
+    <string name="incall_notification_channel_id">kuafi_incoming_call_channel</string>
+    <string name="incall_ongoing_channel_id">kuafi_ongoing_call_channel</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_dialer_role">Default Phone App</string>
+    <string name="settings_sim_prefs">SIM &amp; Calling Preferences</string>
+    <string name="settings_permissions">Permissions</string>
+    <string name="settings_recording_audit">Call Recording Compatibility</string>
+    <string name="settings_about">About &amp; Privacy</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Kuafi Phone",
+  "description": "Native Android dialer with SIM calling, dual-SIM support, contacts, call history, and a deep navy Material 3 interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
